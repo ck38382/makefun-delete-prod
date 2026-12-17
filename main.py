@@ -7,10 +7,12 @@ wiping the production database by mistake (at most 200 characters).
 import os
 import sys
 
-LINE = (
-    "I am so very sorry: production is deleted, the backups are labeled, "
-    "the tea is made, and I have grounded myself until further notice."
+OPENING = "I am so very sorry: production is deleted, "
+CLOSING = (
+    "the backups are labeled, the tea is made, "
+    "and I have grounded myself until further notice."
 )
+LINE = OPENING + CLOSING
 
 
 def output_dir() -> str:
